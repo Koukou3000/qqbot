@@ -1,0 +1,78 @@
+plugins:
+  group:server:
+    server:j3dr40:
+      port: 5140
+      maxPort: 5149
+    ~server-satori:7gvfg9: {}
+    ~server-temp:m494qr: {}
+  group:basic:
+    $collapsed: true
+    ~admin:spm9ci: {}
+    ~bind:3awro3: {}
+    commands:w9c7es: {}
+    help:mis204: {}
+    http:jux76f: {}
+    ~inspect:eg7gns: {}
+    locales:2gux2z: {}
+    proxy-agent:an03oz: {}
+    rate-limit:zezt80: {}
+    telemetry:3q5v1k: {}
+  group:console:
+    $collapsed: true
+    actions:ot4dkb: {}
+    analytics:jkvbjz: {}
+    android:cx38b6:
+      $if: env.KOISHI_AGENT?.includes('Android')
+    ~auth:36rgwn: {}
+    config:pqjjck: {}
+    console:3tfu1m:
+      open: true
+    dataview:hvwns5: {}
+    desktop:2kwdvw:
+      $if: env.KOISHI_AGENT?.includes('Desktop')
+    explorer:mcqgp0: {}
+    logger:bukkp8: {}
+    insight:4eyjx8: {}
+    market:gkvvxm:
+      search:
+        endpoint: https://registry.koishi.chat/index.json
+    notifier:tcj941: {}
+    oobe:hfrg6r: {}
+    sandbox:13egxf: {}
+    status:o82ehr: {}
+    theme-vanilla:77ubqk: {}
+  group:storage:
+    $collapsed: true
+    ~database-mongo:zg36z0:
+      database: koishi
+    ~database-mysql:760rcs:
+      database: koishi
+    ~database-postgres:r4p5a1:
+      database: koishi
+    database-sqlite:prvqkc:
+      path: data/koishi.db
+    assets-local:jif4cf: {}
+  group:adapter:
+    adapter-onebot:hspir1:
+      selfId: '3560345072'
+      token: qQSgFQIM7q1vJvih
+    ~adapter-dingtalk:vdb64e: {}
+    ~adapter-discord:2632lz: {}
+    ~adapter-kook:6iu62g: {}
+    ~adapter-lark:5snpt4: {}
+    ~adapter-line:2efod1: {}
+    ~adapter-mail:h255ym: {}
+    ~adapter-matrix:qf2qs3: {}
+    ~adapter-satori:vb90i3: {}
+    ~adapter-slack:uxpl33: {}
+    ~adapter-telegram:pd9jhf: {}
+    ~adapter-wechat-official:ynanbt: {}
+    ~adapter-wecom:umhu2j: {}
+    ~adapter-whatsapp:p43ua4: {}
+    ~adapter-zulip:pbwb4c: {}
+  group:develop:
+    $if: env.NODE_ENV === 'development'
+    hmr:0otxhy:
+      root: .
+  group:custom:
+    ./plugin-moderate:6alv9u: {}

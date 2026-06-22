@@ -1,0 +1,18 @@
+- id: kw7pmm
+  name: yakumo
+  config:
+    pipeline:
+      build:
+        - tsc
+        - esbuild
+        - client
+      clean:
+        - tsc --clean
+- id: gxgcry
+  name: yakumo-esbuild
+- id: tsdkru
+  name: yakumo-tsc
+- id: mufckk
+  name: '@koishijs/client/lib'
+- id: de9h6a
+  name: yakumo/run
