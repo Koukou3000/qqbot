@@ -61,8 +61,6 @@ module.exports = (ctx) => {
       return; 
     }
 
-    // 时段限制 
-    if (!isWorkTime()) return;
   
     // ========== 第四步：提取当前消息所有图片链接 ==========    
     console.log('============== ', new Date().toLocaleTimeString(), ' ==================') 
@@ -324,15 +322,6 @@ async function fileToBase64(filePath) {
   return buffer.toString('base64')
 }
 
-/**
- * 工作时段判断：周一至周六 8:00-18:59
- */
-function isWorkTime() {
-  const now = new Date();
-  const day = now.getDay(); 
-  const hour = now.getHours();
-  return day >= 1 && day <= 6 && hour >= 8 && hour < 19;
-}
 
 
 /**

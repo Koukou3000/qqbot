@@ -56,6 +56,8 @@ plugins:
     adapter-onebot:hspir1:
       selfId: '3560345072'
       token: qQSgFQIM7q1vJvih
+      protocol: ws-reverse
+      path: /onebot
     ~adapter-dingtalk:vdb64e: {}
     ~adapter-discord:2632lz: {}
     ~adapter-kook:6iu62g: {}
