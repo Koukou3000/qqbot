@@ -44,7 +44,8 @@ module.exports = (ctx) => {
     if (!isGroup) return;
 
     // @机器人 on/off 控制开关 ==========
-    const isAtSelf = session._stripped.atSelf; // 判断是否at了机器人
+    console.log(session)
+    const isAtSelf = session._stripped?.atSelf ?? false; // 判断是否at了机器人
     const msgRaw = session.content.trim().toLowerCase(); 
     if (isAtSelf) {
       if (msgRaw.includes('on')) {
